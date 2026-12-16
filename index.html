@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PurrSpace | Discover the World of Cats</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#" class="logo">purr<span>space.</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#explore">Explore Breeds</a>
+            <a href="#compare">Compare</a>
+        </nav>
+
+        <a href="#explore" class="nav-button">Discover Cats ↗</a>
+    </header>
+
+    <!-- Hero Section -->
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">THE WORLD OF FELINES</span>
+                <h1>Every cat has a <span>story.</span></h1>
+                <p>
+                    Discover beautiful cat breeds, explore their personalities
+                    and find your new favourite feline.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#explore" class="primary-button">Explore Breeds ↗</a>
+                    <a href="#random" class="secondary-button">Meet a Random Cat</a>
+                </div>
+
+                <div class="hero-note">
+                    <span>✦</span> Discover. Explore. Compare.
+                </div>
+            </div>
+
+            <div class="hero-image">
+    <img
+        id="heroCatImage"
+        src="https://images.unsplash.com/photo-1573865526739-10659fec78a5?w=900"
+        alt="Beautiful cat"
+    >
+
+    <div class="image-label">
+        <span>01 / CAT DISCOVERY</span>
+        <strong>Made for cat lovers.</strong>
+    </div>
+</div>
+        </section>
+
+        <!-- Random Cat Section -->
+        <section class="random-section section" id="random">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">A LITTLE SURPRISE</span>
+                    <h2>Meet a random cat.</h2>
+                    <p>You never know which adorable face comes next.</p>
+                </div>
+                <button class="outline-button" id="newCatBtn">↻ New Cat</button>
+            </div>
+
+            <div class="random-card">
+                <div class="random-image">
+                    <img id="randomCatImage" src="" alt="Random cat">
+                    <div class="image-tag">YOUR RANDOM CAT</div>
+                </div>
+
+                <div class="random-info">
+                    <span class="eyebrow">TODAY'S DISCOVERY</span>
+                    <h3 id="randomCatName">Meet your new friend</h3>
+                    <p id="randomCatDescription">
+                        A lovely little surprise is waiting for you.
+                    </p>
+                    <button class="dark-button" id="anotherCatBtn">Show Another Cat ↗</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Breed Explorer -->
+        <section class="explore-section section" id="explore">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">FIND YOUR FAVOURITE</span>
+                    <h2>Explore cat breeds.</h2>
+                    <p>From playful personalities to beautiful appearances.</p>
+                </div>
+            </div>
+
+            <div class="search-container">
+                <span class="search-icon">⌕</span>
+                <input type="text" id="breedSearch" placeholder="Search a breed, e.g. Persian, Siamese...">
+                <button id="searchBtn">Search</button>
+                <div id="suggestions" class="suggestions"></div>
+            </div>
+
+            <div class="filter-heading">
+                <span>POPULAR BREEDS</span>
+                <span id="breedCount">Discovering breeds...</span>
+            </div>
+
+            <div id="breedGallery" class="breed-grid">
+                <p class="loading">Loading beautiful cat breeds...</p>
+            </div>
+
+            <div class="gallery-controls">
+                <button id="loadMoreBreeds" class="outline-button">Explore More Breeds ↓</button>
+                <button id="loadMoreImages" class="outline-button" style="display: none;">Load More Photos ↓</button>
+            </div>
+        </section>
+
+        <!-- Cat of the Day -->
+        <section class="spotlight-section section">
+            <div class="spotlight-text">
+                <span class="eyebrow">SPECIAL SPOTLIGHT</span>
+                <h2>Cat of the day.</h2>
+                <p>A special breed deserves a special moment. Discover a new feline personality.</p>
+                <button id="spotlightBtn" class="light-button">Discover Today's Cat ↗</button>
+            </div>
+
+            <div class="spotlight-card" id="spotlightCard">
+                <div class="spotlight-image">
+                    <img id="spotlightImage" src="" alt="Cat of the day">
+                </div>
+                <div class="spotlight-info">
+                    <span class="eyebrow">FEATURED BREED</span>
+                    <h3 id="spotlightName">Your next discovery</h3>
+                    <p id="spotlightDescription">Discover something wonderful.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Breed Details -->
+        <section class="details-section section" id="details">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">GET TO KNOW THEM</span>
+                    <h2>Meet the breed.</h2>
+                    <p>Select a breed to explore its personality and characteristics.</p>
+                </div>
+            </div>
+
+            <div id="breedDetails" class="details-card">
+                <div class="empty-details">
+                    <span>🐈</span>
+                    <h3>Choose a breed to get started</h3>
+                    <p>Search or select any breed from the explorer above.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Breed Comparison -->
+        <section class="compare-section section" id="compare">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">TWO BREEDS. ONE DISCOVERY.</span>
+                    <h2>Compare your favourites.</h2>
+                    <p>Curious about the differences? Put two breeds side by side.</p>
+                </div>
+            </div>
+
+            <div class="compare-controls">
+                <div>
+                    <label for="breedOne">FIRST BREED</label>
+                    <select id="breedOne">
+                        <option value="">Select a breed</option>
+                    </select>
+                </div>
+
+                <div class="versus">VS</div>
+
+                <div>
+                    <label for="breedTwo">SECOND BREED</label>
+                    <select id="breedTwo">
+                        <option value="">Select a breed</option>
+                    </select>
+                </div>
+            </div>
+
+            <button id="compareBtn" class="dark-button compare-button">Compare Breeds ↗</button>
+
+            <div id="comparisonResult" class="comparison-result"></div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <a href="#" class="logo">purr<span>space.</span></a>
+        <p>A little space for everyone who loves cats.</p>
+        <span>Powered by TheCatAPI · Made with curiosity © 2026</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
